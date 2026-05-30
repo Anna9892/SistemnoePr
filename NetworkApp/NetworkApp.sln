@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetServer", "NetServer\NetServer.csproj", "{11D4A805-A9C6-4DEA-89D4-B40D1D196BA7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetClient", "NetClient\NetClient.csproj", "{8EEE173C-228D-4A74-BDC7-E9E312BA4547}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{11D4A805-A9C6-4DEA-89D4-B40D1D196BA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11D4A805-A9C6-4DEA-89D4-B40D1D196BA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11D4A805-A9C6-4DEA-89D4-B40D1D196BA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11D4A805-A9C6-4DEA-89D4-B40D1D196BA7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8EEE173C-228D-4A74-BDC7-E9E312BA4547}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EEE173C-228D-4A74-BDC7-E9E312BA4547}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EEE173C-228D-4A74-BDC7-E9E312BA4547}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EEE173C-228D-4A74-BDC7-E9E312BA4547}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3EB501F7-B56E-43D3-A904-1F639C00787C}
+	EndGlobalSection
+EndGlobal

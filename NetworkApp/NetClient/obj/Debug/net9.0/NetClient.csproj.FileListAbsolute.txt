@@ -1,0 +1,15 @@
+C:\Users\Defen\source\repos\NetworkApp\NetClient\obj\Debug\net9.0\NetClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Defen\source\repos\NetworkApp\NetClient\obj\Debug\net9.0\NetClient.AssemblyInfoInputs.cache
+C:\Users\Defen\source\repos\NetworkApp\NetClient\obj\Debug\net9.0\NetClient.AssemblyInfo.cs
+C:\Users\Defen\source\repos\NetworkApp\NetClient\obj\Debug\net9.0\NetClient.csproj.CoreCompileInputs.cache
+C:\Users\Defen\source\repos\NetworkApp\NetClient\obj\Debug\net9.0\NetClient.sourcelink.json
+C:\Users\Defen\source\repos\NetworkApp\NetClient\bin\Debug\net9.0\NetClient.exe
+C:\Users\Defen\source\repos\NetworkApp\NetClient\bin\Debug\net9.0\NetClient.deps.json
+C:\Users\Defen\source\repos\NetworkApp\NetClient\bin\Debug\net9.0\NetClient.runtimeconfig.json
+C:\Users\Defen\source\repos\NetworkApp\NetClient\bin\Debug\net9.0\NetClient.dll
+C:\Users\Defen\source\repos\NetworkApp\NetClient\bin\Debug\net9.0\NetClient.pdb
+C:\Users\Defen\source\repos\NetworkApp\NetClient\obj\Debug\net9.0\NetClient.dll
+C:\Users\Defen\source\repos\NetworkApp\NetClient\obj\Debug\net9.0\refint\NetClient.dll
+C:\Users\Defen\source\repos\NetworkApp\NetClient\obj\Debug\net9.0\NetClient.pdb
+C:\Users\Defen\source\repos\NetworkApp\NetClient\obj\Debug\net9.0\NetClient.genruntimeconfig.cache
+C:\Users\Defen\source\repos\NetworkApp\NetClient\obj\Debug\net9.0\ref\NetClient.dll

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "NetServer\\NetServer.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "NetClient\\NetClient.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
